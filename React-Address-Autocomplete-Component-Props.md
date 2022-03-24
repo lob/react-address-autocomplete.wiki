@@ -37,8 +37,6 @@ Autocomplete renders a [react-select](https://react-select.com/) input field whi
   - Callback function when the select component changes. The equivalent to react-select's `onChange` prop
 - onInputChange `({ newValue: string, actionMeta: Object }) => void`
   - Callback function when the input value changes. See [react-select](https://react-select.com/props) for more details
-- onSuggestion `(suggestions: [SelectionObject]) => void`
-  - Callback function when the API has return potential address for autocomplete.
 - onError `(errorMessage: string) => void`
   - Callback function when we receive an API error.
 - primaryLineOnly `boolean`

@@ -41,6 +41,8 @@ Autocomplete renders a [react-select](https://react-select.com/) input field whi
   - Callback function when we receive an API error.
 - primaryLineOnly `boolean`
   - When true, applying a suggestion updates the value of our select component with only the primary line of the address instead of the complete address.
+- disableLobLogo `boolean`
+  - When true, the initial Lob logo will not be shown when there are no search results. The Lob logo will still be shown on search results for attribution reasons. We are working on shrinking the logo size to make the end UI/UX more palatable. 
 
 ## AddressForm Props
 Renders a group of input fields for each address component (primary, secondary, city, state, zip) where the primary line input is an Autocomplete component. When the user selects an autocomplete suggestion the resulting address is inserted into its corresponding address component input field.
